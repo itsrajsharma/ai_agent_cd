@@ -1,0 +1,17 @@
+[project]
+name = "c4-automation"
+version = "0.1.0"
+description = "LangGraph-based automation for updating Collegedunia C4 CMS university data"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=1.0.0",
+    "langchain-core>=0.3.0",
+    "langchain-google-genai>=2.0.0",
+    "httpx>=0.27.0",
+    "beautifulsoup4>=4.12.0",
+    "lxml>=5.0.0",
+    "pydantic>=2.7.0",
+    "playwright>=1.48.0",
+    "python-dotenv>=1.0.0",
+    "trafilatura>=1.12.0",
+]
